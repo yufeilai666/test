@@ -801,18 +801,6 @@ http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 http://go.bkpcp.top/mg/zjws
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hunan/湖南卫视4K.png" group-title="加入易發群",湖南卫视4K
 http://go.bkpcp.top/mg/hunws
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏卫视4K.png" group-title="加入易發群",江苏卫视4K
-http://8.138.7.223/tv/jsws4k.php
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东卫视4K.png" group-title="加入易發群",广东卫视4K
-http://nn.7x9d.cn/91tv1.php?e=gdws4k
-#EXTINF:-1 tvg-id="深圳衛視" tvg-name="深圳衛視" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/深圳卫视4K.png" group-title="加入易發群",深圳卫视4K
-http://nn.7x9d.cn/91tv1.php?e=szws4k
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hunan/湖南卫视4K.png" group-title="加入易發群",湖南卫视4K
-http://nn.7x9d.cn/91tv1.php?e=hnws4k
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/浙江卫视4K.png" group-title="加入易發群",浙江卫视4K
-http://nn.7x9d.cn/91tv1.php?e=zjws4k
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/东方卫视4K.png" group-title="加入易發群",东方卫视4K
-http://nn.7x9d.cn/91tv1.php?e=dfws4k
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/苏州4K.png" group-title="加入易發群",苏州4K
 https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/河北卫视4K.png" group-title="加入易發群",河北卫视4K
@@ -873,8 +861,6 @@ rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-xingying
 rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-huaju
 #EXTINF:-1 group-title="极速港台（挂梯）",NOW紫金
 rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-zijin
-#EXTINF:-1 tvg-id="CM+ (新加坡)" tvg-name="CM+" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CM+.png" group-title="极速港台（挂梯）",CM+
-rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-cmjia
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/鳳凰中文.png" group-title="极速港台（挂梯）",凤凰中文
 https://cc.123.rr.kg/163189/fhzw
 #EXTINF:-1 tvg-id="翡翠台4K" tvg-name="翡翠台4K" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/翡翠台.png" group-title="极速港台（挂梯）",翡翠台
@@ -1279,20 +1265,6 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 https://live.wcetv.com/hls/m3u8/ttvnews.m3u8
 #EXTINF:-1 group-title="四季台湾",原视
 https://hc9lby9bzw8zcar.wcetv.com/hls/titv.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/民视新闻.png" group-title="四季台湾",民视新闻
-http://211.72.174.95:8117/0.ts
-#EXTINF:-1 tvg-id="中視" tvg-name="中視" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/中視.png" group-title="四季台湾",中视
-http://211.72.174.95:8113/0.ts
-#EXTINF:-1 tvg-id="華視" tvg-name="華視" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/华视.png" group-title="四季台湾",华视
-http://211.72.174.95:8114/0.ts
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/公視.png" group-title="四季台湾",公视
-http://211.72.174.95:8116/0.ts
-#EXTINF:-1 tvg-id="民視" tvg-name="民視" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/民视.png" group-title="四季台湾",民视
-http://211.72.174.95:8115/0.ts
-#EXTINF:-1 tvg-id="台視 (tbc)" tvg-name="台視" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/台視.png" group-title="四季台湾",台视
-http://211.72.174.95:8112/0.ts
-#EXTINF:-1 tvg-id="東森新聞" tvg-name="東森新聞" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/東森新聞.png" group-title="四季台湾",东森新闻
-http://211.72.174.95:8138/0.ts
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/中視經典.png" group-title="四季台湾",中视经典
 http://167.88.62.43:64008/0.ts
 #EXTINF:-1 group-title="四季台湾",中视箐采
@@ -2245,6 +2217,156 @@ http://cfss.cc/cdn/dy/yscjxmt.flv
 http://cfss.cc/cdn/dy/clscccaijing.flv
 #EXTINF:-1 group-title="抖音直播",小强热线浙江教科
 http://cfss.cc/cdn/dy/ZTV4.flv
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV1.png" group-title="广东荔枝网",CCTV1
+http://ok351.okayvpn.com:3000/cctv1/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV2.png" group-title="广东荔枝网",CCTV2
+http://ok351.okayvpn.com:3000/cctv2/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV3.png" group-title="广东荔枝网",CCTV3
+http://ok351.okayvpn.com:3000/cctv3/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV4.png" group-title="广东荔枝网",CCTV4
+http://ok351.okayvpn.com:3000/cctv4/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV5.png" group-title="广东荔枝网",CCTV5
+http://ok351.okayvpn.com:3000/cctv5/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV5+.png" group-title="广东荔枝网",CCTV5+
+http://ok351.okayvpn.com:3000/cctv5p/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV6.png" group-title="广东荔枝网",CCTV6
+http://ok351.okayvpn.com:3000/cctv6/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV7.png" group-title="广东荔枝网",CCTV7
+http://ok351.okayvpn.com:3000/cctv7/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV8.png" group-title="广东荔枝网",CCTV8
+http://ok351.okayvpn.com:3000/cctv8/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV9.png" group-title="广东荔枝网",CCTV9
+http://ok351.okayvpn.com:3000/cctv9/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV10.png" group-title="广东荔枝网",CCTV10
+http://ok351.okayvpn.com:3000/cctv10/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV11.png" group-title="广东荔枝网",CCTV11
+http://ok351.okayvpn.com:3000/cctv11/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV12.png" group-title="广东荔枝网",CCTV12
+http://ok351.okayvpn.com:3000/cctv12/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV13.png" group-title="广东荔枝网",CCTV13
+http://ok351.okayvpn.com:3000/cctv13/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV14.png" group-title="广东荔枝网",CCTV14
+http://ok351.okayvpn.com:3000/cctv14/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV15.png" group-title="广东荔枝网",CCTV15
+http://ok351.okayvpn.com:3000/cctv15/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV16.png" group-title="广东荔枝网",CCTV16
+http://ok351.okayvpn.com:3000/cctv16/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/CCTV17.png" group-title="广东荔枝网",CCTV17
+http://ok351.okayvpn.com:3000/cctv17/playlist.m3u8
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏卫视.png" group-title="广东荔枝网",江苏卫视
+http://ok351.okayvpn.com:3000/js_jsws/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",江苏卫视(4K)
+http://ok351.okayvpn.com:3000/js_jsws4k/playlist.m3u8
+#EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏城市.png" group-title="广东荔枝网",江苏城市
+http://ok351.okayvpn.com:3000/js_jscs/playlist.m3u8
+#EXTINF:-1 tvg-id="江苏综艺" tvg-name="江苏综艺" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏综艺.png" group-title="广东荔枝网",江苏综艺
+http://ok351.okayvpn.com:3000/js_jszy/playlist.m3u8
+#EXTINF:-1 tvg-id="江苏影视" tvg-name="江苏影视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏影视.png" group-title="广东荔枝网",江苏影视
+http://ok351.okayvpn.com:3000/js_jsys/playlist.m3u8
+#EXTINF:-1 tvg-id="江苏新闻" tvg-name="江苏新闻" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏新闻.png" group-title="广东荔枝网",江苏新闻
+http://ok351.okayvpn.com:3000/js_jsxw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="广东荔枝网",江苏教育
+http://ok351.okayvpn.com:3000/js_jsjy/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏体育休闲.png" group-title="广东荔枝网",江苏体育休闲
+http://ok351.okayvpn.com:3000/js_jsxx/playlist.m3u8
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/优漫卡通.png" group-title="广东荔枝网",优漫卡通
+http://ok351.okayvpn.com:3000/js_ymkt/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="广东荔枝网",江苏国际
+http://ok351.okayvpn.com:3000/js_jsgj/playlist.m3u8
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/浙江卫视.png" group-title="广东荔枝网",浙江卫视
+http://ok351.okayvpn.com:3000/zj_zhejiangweishi/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/钱江都市.png" group-title="广东荔枝网",钱江都市
+http://ok351.okayvpn.com:3000/zj_qianjiangdushi/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",教科影视
+http://ok351.okayvpn.com:3000/zj_jiaokeyingshi/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",民生休闲
+http://ok351.okayvpn.com:3000/zj_minshengxiuxian/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",新闻
+http://ok351.okayvpn.com:3000/zj_xinwen/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangxi/少儿频道.png" group-title="广东荔枝网",少儿频道
+http://ok351.okayvpn.com:3000/zj_shaoerpindao/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/浙江国际.png" group-title="广东荔枝网",浙江国际
+http://ok351.okayvpn.com:3000/zj_guoji/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/之江纪录.png" group-title="广东荔枝网",之江纪录
+http://ok351.okayvpn.com:3000/zj_zhijiangjilu/playlist.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/山东卫视.png" group-title="广东荔枝网",山东卫视
+http://ok351.okayvpn.com:3000/sd_sdtv/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",齐鲁频道
+http://ok351.okayvpn.com:3000/sd_qlpd/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",体育频道
+http://ok351.okayvpn.com:3000/sd_typd/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",生活频道
+http://ok351.okayvpn.com:3000/sd_shpd/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",综艺频道
+http://ok351.okayvpn.com:3000/sd_zypd/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",农科频道
+http://ok351.okayvpn.com:3000/sd_nkpd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/文旅频道.png" group-title="广东荔枝网",文旅频道
+http://ok351.okayvpn.com:3000/sd_yspd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangxi/少儿频道.png" group-title="广东荔枝网",少儿频道
+http://ok351.okayvpn.com:3000/sd_sepd/playlist.m3u8
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/河北卫视.png" group-title="广东荔枝网",河北卫视
+http://ok351.okayvpn.com:3000/hb_hebeiweishi/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangxi/经济生活.png" group-title="广东荔枝网",经济生活
+http://ok351.okayvpn.com:3000/hb_jingjishenghuo/playlist.m3u8
+#EXTINF:-1 tvg-id="河北都市 (2)" tvg-name="河北都市" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hebei/河北都市.png" group-title="广东荔枝网",河北都市
+http://ok351.okayvpn.com:3000/hb_hebeidushi/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",文旅体育
+http://ok351.okayvpn.com:3000/hb_wenlvtiyu/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",少儿科教
+http://ok351.okayvpn.com:3000/hb_shaoerkejiao/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/三农频道.png" group-title="广东荔枝网",三农频道
+http://ok351.okayvpn.com:3000/hb_sannongpindao/playlist.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东卫视.png" group-title="广东荔枝网",广东卫视
+http://ok351.okayvpn.com:3000/gd_guangdongweishi/playlist.m3u8
+#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东珠江.png" group-title="广东荔枝网",广东珠江
+http://ok351.okayvpn.com:3000/gd_guangdongzhujiang/playlist.m3u8
+#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东新闻.png" group-title="广东荔枝网",广东新闻
+http://ok351.okayvpn.com:3000/gd_guangdongxinwen/playlist.m3u8
+#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东民生.png" group-title="广东荔枝网",广东民生
+http://ok351.okayvpn.com:3000/gd_guangdongminsheng/playlist.m3u8
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东体育.png" group-title="广东荔枝网",广东体育
+http://ok351.okayvpn.com:3000/gd_guangdongtiyu/playlist.m3u8
+#EXTINF:-1 tvg-id="大灣區衛視" tvg-name="大灣區衛視" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/大湾区卫视.png" group-title="广东荔枝网",大湾区卫视
+http://ok351.okayvpn.com:3000/gd_dawanquweishi/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",大湾区卫视（海外版）
+http://ok351.okayvpn.com:3000/gd_dawanquweishi_haiwai/playlist.m3u8
+#EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东影视.png" group-title="广东荔枝网",广东影视
+http://ok351.okayvpn.com:3000/gd_guangdongyingshi/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/4k.png" group-title="广东荔枝网",4K
+http://ok351.okayvpn.com:3000/gd_4kchaogaoqing/playlist.m3u8
+#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/广东少儿.png" group-title="广东荔枝网",广东少儿
+http://ok351.okayvpn.com:3000/gd_guangdongshaoer/playlist.m3u8
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/嘉佳卡通.png" group-title="广东荔枝网",嘉佳卡通
+http://ok351.okayvpn.com:3000/gd_jiajiakatong/playlist.m3u8
+#EXTINF:-1 tvg-id="岭南戏曲" tvg-name="岭南戏曲" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/岭南戏曲.png" group-title="广东荔枝网",岭南戏曲
+http://ok351.okayvpn.com:3000/gd_lingnanxiqu/playlist.m3u8
+#EXTINF:-1 tvg-id="广东移动" tvg-name="广东移动" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/广东移动.png" group-title="广东荔枝网",广东移动
+http://ok351.okayvpn.com:3000/gd_guangdongyidong/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",广东台经典剧
+http://ok351.okayvpn.com:3000/gd_jingdianju/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/纪录片.png" group-title="广东荔枝网",纪录片
+http://ok351.okayvpn.com:3000/gd_jilupian/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",健康
+http://ok351.okayvpn.com:3000/gd_jiankang/playlist.m3u8
+#EXTINF:-1 group-title="广东荔枝网",GRTN生活频道
+http://ok351.okayvpn.com:3000/gd_grtnshenghuo/playlist.m3u8
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/金鹰卡通.png" group-title="广东荔枝网",金鹰卡通
+http://ok351.okayvpn.com:3000/mg_jykt/playlist.m3u8
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖南经视.png" group-title="广东荔枝网",湖南经视
+http://ok351.okayvpn.com:3000/mg_hnjs/playlist.m3u8
+#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖南娱乐.png" group-title="广东荔枝网",湖南娱乐
+http://ok351.okayvpn.com:3000/mg_hnyl/playlist.m3u8
+#EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖南电影.png" group-title="广东荔枝网",湖南电影
+http://ok351.okayvpn.com:3000/mg_hndy/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖南都市.png" group-title="广东荔枝网",湖南都市
+http://ok351.okayvpn.com:3000/mg_hnds/playlist.m3u8
+#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖南电视劇.png" group-title="广东荔枝网",湖南电视剧
+http://ok351.okayvpn.com:3000/mg_hndsj/playlist.m3u8
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/金鹰纪实.png" group-title="广东荔枝网",金鹰纪实
+http://ok351.okayvpn.com:3000/mg_jyjs/playlist.m3u8
+#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/湖南爱晚.png" group-title="广东荔枝网",湖南爱晚
+http://ok351.okayvpn.com:3000/mg_hnaw/playlist.m3u8
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东影视.png" group-title="广东荔枝网",广东影视
 http://k.061899.xyz/k.php?id=gdys
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/广东珠江.png" group-title="广东荔枝网",广东珠江
