@@ -98,7 +98,6 @@ jobs:
           # Python依赖脚本
           "config/bbcable_backup_channels_dict.py"
           "config/tvmao_channels_list.py"
-          "config/radio_cn_epg.state.json"
           # 可以添加更多依赖文件
           # "config.json"
         )
