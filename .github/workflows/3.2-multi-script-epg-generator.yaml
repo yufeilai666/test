@@ -86,7 +86,7 @@ jobs:
         # 定义要执行的脚本数组
         scripts=(
           "epg-generator.php"
-          "epg-fixer.php"
+          # "epg-fixer.php"
         )
         
         # 存储失败脚本的数组
