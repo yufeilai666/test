@@ -5973,7 +5973,7 @@ http://38.75.136.137:98/gslb/dsdqpub/cqjc.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/cqkj.m3u8?auth=testpub
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/重庆汽摩.png" group-title="央视频",重庆汽摩
 http://38.75.136.137:98/gslb/dsdqpub/cqqm.m3u8?auth=testpub
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Chongqing/重庆少儿.png" group-title="央视频",重庆少儿
+#EXTINF:-1 tvg-id="重庆少儿" tvg-name="重庆少儿" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Chongqing/重庆少儿.png" group-title="央视频",重庆少儿
 http://38.75.136.137:98/gslb/dsdqpub/cqse.m3u8?auth=testpub
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Chongqing/重庆红岩文化.png" group-title="央视频",重庆红岩文化
 http://38.75.136.137:98/gslb/dsdqpub/cqss.m3u8?auth=testpub
