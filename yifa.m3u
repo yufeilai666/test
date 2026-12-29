@@ -1219,7 +1219,7 @@ http://iptv.4666888.xyz/iptv2A.php?id=41
 http://iptv.4666888.xyz/iptv2A.php?id=44
 #EXTINF:-1 group-title="极速港台2",八大空间
 http://iptv.4666888.xyz/iptv2A.php?id=45
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/Global/TV5Monde.png" group-title="极速港台2",TV5MONDE
+#EXTINF:-1 tvg-id="TV5MONDE (2)" tvg-name="TV5MONDE" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/Global/TV5Monde.png" group-title="极速港台2",TV5MONDE
 http://iptv.4666888.xyz/iptv2A.php?id=46
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/幸福空间居家.png" group-title="极速港台2",幸福空间居家
 http://iptv.4666888.xyz/iptv2A.php?id=47
@@ -1663,7 +1663,7 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476271.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476274.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/爱尔达体育1台.png" group-title="哈港台（挂梯）",愛爾達體育1台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477037.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/愛爾達體育2台.png" group-title="哈港台（挂梯）",愛爾達體育2台
+#EXTINF:-1 tvg-id="愛爾達體育2台 (2)" tvg-name="愛爾達體育2台" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/愛爾達體育2台.png" group-title="哈港台（挂梯）",愛爾達體育2台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477079.m3u8
 #EXTINF:-1 tvg-id="博斯高球二台" tvg-name="博斯高球二台" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/博斯高球二台.png" group-title="哈港台（挂梯）",博斯高球二台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477073.m3u8
