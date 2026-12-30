@@ -65,9 +65,21 @@
     <title lang="zh_HK">新聞專輯</title>
     <desc>新聞及公共事務部製作</desc>
   </programme>
-  <programme start="20261230183000 +0800" stop="20261230230000 +0800" channel="雷霆881">
-    <title lang="zh_HK">一馬當先（跑馬地）</title>
-    <desc>881 主持人</desc>
+  <programme start="20261230183000 +0800" stop="20261230200000 +0800" channel="雷霆881">
+    <title lang="zh_HK">人民大道中</title>
+    <desc>黃永,吳詠希</desc>
+  </programme>
+  <programme start="20261230200000 +0800" stop="20261230210000 +0800" channel="雷霆881">
+    <title lang="zh_HK">杏林茶</title>
+    <desc>Dr. Tim,阮子健,熊書頤</desc>
+  </programme>
+  <programme start="20261230210000 +0800" stop="20261230220000 +0800" channel="雷霆881">
+    <title lang="zh_HK">有誰共鳴</title>
+    <desc>有誰共鳴 嘉賓主持</desc>
+  </programme>
+  <programme start="20261230220000 +0800" stop="20261230230000 +0800" channel="雷霆881">
+    <title lang="zh_HK">樂和心事</title>
+    <desc>樂樂</desc>
   </programme>
   <programme start="20261230230000 +0800" stop="20261231000000 +0800" channel="雷霆881">
     <title lang="zh_HK">又係時候同一天講再見</title>
