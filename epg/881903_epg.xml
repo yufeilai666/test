@@ -9,78 +9,6 @@
   <channel id="AM864">
     <display-name>商業電台 AM864</display-name>
   </channel>
-  <programme start="20261229020000 +0800" stop="20261229063000 +0800" channel="雷霆881">
-    <title lang="zh_HK">一切從音樂開始</title>
-    <desc>余宜發,蔡靜怡,江慧楓</desc>
-  </programme>
-  <programme start="20261229063000 +0800" stop="20261229070000 +0800" channel="雷霆881">
-    <title lang="zh_HK">晴朗早晨全餐</title>
-    <desc>楊樂笙,關仲然,葉子,阿料</desc>
-  </programme>
-  <programme start="20261229070000 +0800" stop="20261229071500 +0800" channel="雷霆881">
-    <title lang="zh_HK">新聞專輯</title>
-    <desc>新聞及公共事務部製作</desc>
-  </programme>
-  <programme start="20261229071500 +0800" stop="20261229080000 +0800" channel="雷霆881">
-    <title lang="zh_HK">晴朗早晨全餐</title>
-    <desc>楊樂笙,關仲然,葉子,阿料</desc>
-  </programme>
-  <programme start="20261229080000 +0800" stop="20261229100000 +0800" channel="雷霆881">
-    <title lang="zh_HK">在晴朗的一天出發</title>
-    <desc>郭志仁,陳聰,楊樂笙,陳志雲</desc>
-  </programme>
-  <programme start="20261229100000 +0800" stop="20261229103000 +0800" channel="雷霆881">
-    <title lang="zh_HK">自家女皇</title>
-    <desc>吳詠希,梁淑意,黃鳳嫺</desc>
-  </programme>
-  <programme start="20261229103000 +0800" stop="20261229120000 +0800" channel="雷霆881">
-    <title lang="zh_HK">一家大晒</title>
-    <desc>葉宇澄,Anjay</desc>
-  </programme>
-  <programme start="20261229120000 +0800" stop="20261229123000 +0800" channel="雷霆881">
-    <title lang="zh_HK">新聞專輯</title>
-    <desc>新聞及公共事務部製作</desc>
-  </programme>
-  <programme start="20261229123000 +0800" stop="20261229130000 +0800" channel="雷霆881">
-    <title lang="zh_HK">十八樓C座</title>
-    <desc>金剛,朱雪梅,陳慕賢,李錦,何文光,陳聰,伍甄琪</desc>
-  </programme>
-  <programme start="20261229130000 +0800" stop="20261229140000 +0800" channel="雷霆881">
-    <title lang="zh_HK">一點叮一叮</title>
-    <desc>何飛鳳</desc>
-  </programme>
-  <programme start="20261229140000 +0800" stop="20261229150000 +0800" channel="雷霆881">
-    <title lang="zh_HK">人生交叉盤</title>
-    <desc>陳永陸,伍甄琪</desc>
-  </programme>
-  <programme start="20261229150000 +0800" stop="20261229170000 +0800" channel="雷霆881">
-    <title lang="zh_HK">1圈圈</title>
-    <desc>天欣,朱菁</desc>
-  </programme>
-  <programme start="20261229170000 +0800" stop="20261229180000 +0800" channel="雷霆881">
-    <title lang="zh_HK">經濟脈搏</title>
-    <desc>新聞及公共事務部製作</desc>
-  </programme>
-  <programme start="20261229180000 +0800" stop="20261229183000 +0800" channel="雷霆881">
-    <title lang="zh_HK">新聞專輯</title>
-    <desc>新聞及公共事務部製作</desc>
-  </programme>
-  <programme start="20261229183000 +0800" stop="20261229230000 +0800" channel="雷霆881">
-    <title lang="zh_HK">一馬當先（跑馬地）</title>
-    <desc>881 主持人</desc>
-  </programme>
-  <programme start="20261229230000 +0800" stop="20261230000000 +0800" channel="雷霆881">
-    <title lang="zh_HK">又係時候同一天講再見</title>
-    <desc>江玉歡</desc>
-  </programme>
-  <programme start="20261230000000 +0800" stop="20261230003000 +0800" channel="雷霆881">
-    <title lang="zh_HK">十八樓C座</title>
-    <desc>金剛,朱雪梅,陳慕賢,李錦,何文光,陳聰,伍甄琪</desc>
-  </programme>
-  <programme start="20261230003000 +0800" stop="20261230020000 +0800" channel="雷霆881">
-    <title lang="zh_HK">聽楓的歌</title>
-    <desc>江慧楓</desc>
-  </programme>
   <programme start="20261230020000 +0800" stop="20261230063000 +0800" channel="雷霆881">
     <title lang="zh_HK">一切從音樂開始</title>
     <desc>余宜發,蔡靜怡,江慧楓</desc>
@@ -153,73 +81,89 @@
     <title lang="zh_HK">聽楓的歌</title>
     <desc>江慧楓</desc>
   </programme>
-  <programme start="20261229020000 +0800" stop="20261229060000 +0800" channel="叱咤903">
+  <programme start="20261231020000 +0800" stop="20261231063000 +0800" channel="雷霆881">
     <title lang="zh_HK">一切從音樂開始</title>
     <desc>余宜發,蔡靜怡,江慧楓</desc>
   </programme>
-  <programme start="20261229060000 +0800" stop="20261229070000 +0800" channel="叱咤903">
+  <programme start="20261231063000 +0800" stop="20261231070000 +0800" channel="雷霆881">
+    <title lang="zh_HK">晴朗早晨全餐</title>
+    <desc>楊樂笙,關仲然,葉子,阿料</desc>
+  </programme>
+  <programme start="20261231070000 +0800" stop="20261231071500 +0800" channel="雷霆881">
+    <title lang="zh_HK">新聞專輯</title>
+    <desc>新聞及公共事務部製作</desc>
+  </programme>
+  <programme start="20261231071500 +0800" stop="20261231080000 +0800" channel="雷霆881">
+    <title lang="zh_HK">晴朗早晨全餐</title>
+    <desc>楊樂笙,關仲然,葉子,阿料</desc>
+  </programme>
+  <programme start="20261231080000 +0800" stop="20261231100000 +0800" channel="雷霆881">
+    <title lang="zh_HK">在晴朗的一天出發</title>
+    <desc>郭志仁,陳聰,楊樂笙,陳志雲</desc>
+  </programme>
+  <programme start="20261231100000 +0800" stop="20261231103000 +0800" channel="雷霆881">
+    <title lang="zh_HK">自家女皇</title>
+    <desc>吳詠希,梁淑意,黃鳳嫺</desc>
+  </programme>
+  <programme start="20261231103000 +0800" stop="20261231120000 +0800" channel="雷霆881">
+    <title lang="zh_HK">一家大晒</title>
+    <desc>葉宇澄,Anjay</desc>
+  </programme>
+  <programme start="20261231120000 +0800" stop="20261231123000 +0800" channel="雷霆881">
+    <title lang="zh_HK">新聞專輯</title>
+    <desc>新聞及公共事務部製作</desc>
+  </programme>
+  <programme start="20261231123000 +0800" stop="20261231130000 +0800" channel="雷霆881">
+    <title lang="zh_HK">十八樓C座</title>
+    <desc>金剛,朱雪梅,陳慕賢,李錦,何文光,陳聰,伍甄琪</desc>
+  </programme>
+  <programme start="20261231130000 +0800" stop="20261231140000 +0800" channel="雷霆881">
+    <title lang="zh_HK">一點叮一叮</title>
+    <desc>何飛鳳</desc>
+  </programme>
+  <programme start="20261231140000 +0800" stop="20261231150000 +0800" channel="雷霆881">
+    <title lang="zh_HK">人生交叉盤</title>
+    <desc>陳永陸,伍甄琪</desc>
+  </programme>
+  <programme start="20261231150000 +0800" stop="20261231170000 +0800" channel="雷霆881">
+    <title lang="zh_HK">1圈圈</title>
+    <desc>天欣,朱菁</desc>
+  </programme>
+  <programme start="20261231170000 +0800" stop="20261231180000 +0800" channel="雷霆881">
+    <title lang="zh_HK">經濟脈搏</title>
+    <desc>新聞及公共事務部製作</desc>
+  </programme>
+  <programme start="20261231180000 +0800" stop="20261231183000 +0800" channel="雷霆881">
+    <title lang="zh_HK">新聞專輯</title>
+    <desc>新聞及公共事務部製作</desc>
+  </programme>
+  <programme start="20261231183000 +0800" stop="20261231200000 +0800" channel="雷霆881">
+    <title lang="zh_HK">人民大道中</title>
+    <desc>黃永,吳詠希</desc>
+  </programme>
+  <programme start="20261231200000 +0800" stop="20261231210000 +0800" channel="雷霆881">
+    <title lang="zh_HK">杏林茶</title>
+    <desc>Dr. Tim,阮子健,熊書頤</desc>
+  </programme>
+  <programme start="20261231210000 +0800" stop="20261231220000 +0800" channel="雷霆881">
     <title lang="zh_HK">有誰共鳴</title>
     <desc>有誰共鳴 嘉賓主持</desc>
   </programme>
-  <programme start="20261229070000 +0800" stop="20261229080000 +0800" channel="叱咤903">
-    <title lang="zh_HK">Do Re Mi Fa 酸</title>
-    <desc>阿酸</desc>
+  <programme start="20261231220000 +0800" stop="20261231230000 +0800" channel="雷霆881">
+    <title lang="zh_HK">樂和心事</title>
+    <desc>樂樂</desc>
   </programme>
-  <programme start="20261229080000 +0800" stop="20261229100000 +0800" channel="叱咤903">
-    <title lang="zh_HK">在晴朗的一天出發</title>
-    <desc>林海峰,盧覓雪,阮子健</desc>
+  <programme start="20261231230000 +0800" stop="20270101000000 +0800" channel="雷霆881">
+    <title lang="zh_HK">又係時候同一天講再見</title>
+    <desc>江玉歡</desc>
   </programme>
-  <programme start="20261229100000 +0800" stop="20261229120000 +0800" channel="叱咤903">
-    <title lang="zh_HK">Bad Girl大過佬</title>
-    <desc>森美,阿正,Elsie</desc>
+  <programme start="20270101000000 +0800" stop="20270101003000 +0800" channel="雷霆881">
+    <title lang="zh_HK">十八樓C座</title>
+    <desc>金剛,朱雪梅,陳慕賢,李錦,何文光,陳聰,伍甄琪</desc>
   </programme>
-  <programme start="20261229120000 +0800" stop="20261229140000 +0800" channel="叱咤903">
-    <title lang="zh_HK">叱咤樂壇</title>
-    <desc>謝茜嘉,梁文禮,Woody</desc>
-  </programme>
-  <programme start="20261229140000 +0800" stop="20261229150000 +0800" channel="叱咤903">
-    <title lang="zh_HK">知薰E</title>
-    <desc>朱薰</desc>
-  </programme>
-  <programme start="20261229150000 +0800" stop="20261229163000 +0800" channel="叱咤903">
-    <title lang="zh_HK">口水多過浪花</title>
-    <desc>鄭裕玲,余迪偉,傑朱,余德丞</desc>
-  </programme>
-  <programme start="20261229163000 +0800" stop="20261229170000 +0800" channel="叱咤903">
-    <title lang="zh_HK">廣東歌關注組</title>
-    <desc>阿酸</desc>
-  </programme>
-  <programme start="20261229170000 +0800" stop="20261229190000 +0800" channel="叱咤903">
-    <title lang="zh_HK">聖艾粒LaLaLaLa</title>
-    <desc>少爺占,當奴,Jacky</desc>
-  </programme>
-  <programme start="20261229190000 +0800" stop="20261229200000 +0800" channel="叱咤903">
-    <title lang="zh_HK">集雜志</title>
-    <desc>急急子</desc>
-  </programme>
-  <programme start="20261229200000 +0800" stop="20261229210000 +0800" channel="叱咤903">
-    <title lang="zh_HK">叱咤樂壇Brand Yourself</title>
-    <desc>Woody</desc>
-  </programme>
-  <programme start="20261229210000 +0800" stop="20261229220000 +0800" channel="叱咤903">
-    <title lang="zh_HK">PUMP吧！</title>
-    <desc>馬騮搣,Terry</desc>
-  </programme>
-  <programme start="20261229220000 +0800" stop="20261229230000 +0800" channel="叱咤903">
-    <title lang="zh_HK">心跳行星8520</title>
-    <desc>歪歪</desc>
-  </programme>
-  <programme start="20261229230000 +0800" stop="20261230000000 +0800" channel="叱咤903">
-    <title lang="zh_HK">支力支力EX</title>
-    <desc>薛晉寧</desc>
-  </programme>
-  <programme start="20261230000000 +0800" stop="20261230010000 +0800" channel="叱咤903">
-    <title lang="zh_HK">singaleungsong</title>
-    <desc>梁子</desc>
-  </programme>
-  <programme start="20261230010000 +0800" stop="20261230020000 +0800" channel="叱咤903">
-    <title lang="zh_HK">失眠藥</title>
-    <desc>Oscar</desc>
+  <programme start="20270101003000 +0800" stop="20270101020000 +0800" channel="雷霆881">
+    <title lang="zh_HK">聽楓的歌</title>
+    <desc>江慧楓</desc>
   </programme>
   <programme start="20261230020000 +0800" stop="20261230060000 +0800" channel="叱咤903">
     <title lang="zh_HK">一切從音樂開始</title>
@@ -289,29 +233,73 @@
     <title lang="zh_HK">失眠藥</title>
     <desc>Oscar</desc>
   </programme>
-  <programme start="20261229020000 +0800" stop="20261229070000 +0800" channel="AM864">
-    <title lang="zh_HK">The Early Hours</title>
-    <desc>Joel Delacy</desc>
+  <programme start="20261231020000 +0800" stop="20261231060000 +0800" channel="叱咤903">
+    <title lang="zh_HK">一切從音樂開始</title>
+    <desc>余宜發,蔡靜怡,江慧楓</desc>
   </programme>
-  <programme start="20261229070000 +0800" stop="20261229120000 +0800" channel="AM864">
-    <title lang="zh_HK">Morning Mix</title>
-    <desc>Joel Delacy</desc>
+  <programme start="20261231060000 +0800" stop="20261231070000 +0800" channel="叱咤903">
+    <title lang="zh_HK">有誰共鳴</title>
+    <desc>有誰共鳴 嘉賓主持</desc>
   </programme>
-  <programme start="20261229120000 +0800" stop="20261229170000 +0800" channel="AM864">
-    <title lang="zh_HK">Afternoon Call</title>
-    <desc>Joel Delacy</desc>
+  <programme start="20261231070000 +0800" stop="20261231080000 +0800" channel="叱咤903">
+    <title lang="zh_HK">Do Re Mi Fa 酸</title>
+    <desc>阿酸</desc>
   </programme>
-  <programme start="20261229170000 +0800" stop="20261229210000 +0800" channel="AM864">
-    <title lang="zh_HK">Evenings</title>
-    <desc>Joel Delacy</desc>
+  <programme start="20261231080000 +0800" stop="20261231100000 +0800" channel="叱咤903">
+    <title lang="zh_HK">在晴朗的一天出發</title>
+    <desc>林海峰,盧覓雪,阮子健</desc>
   </programme>
-  <programme start="20261229210000 +0800" stop="20261230000000 +0800" channel="AM864">
-    <title lang="zh_HK">Into the Night</title>
-    <desc>Joel Delacy</desc>
+  <programme start="20261231100000 +0800" stop="20261231120000 +0800" channel="叱咤903">
+    <title lang="zh_HK">Bad Girl大過佬</title>
+    <desc>森美,阿正,Elsie</desc>
   </programme>
-  <programme start="20261230000000 +0800" stop="20261230020000 +0800" channel="AM864">
-    <title lang="zh_HK">The Early Hours</title>
-    <desc>Joel Delacy</desc>
+  <programme start="20261231120000 +0800" stop="20261231140000 +0800" channel="叱咤903">
+    <title lang="zh_HK">叱咤樂壇流行榜2026回顧</title>
+    <desc>謝茜嘉,梁文禮</desc>
+  </programme>
+  <programme start="20261231140000 +0800" stop="20261231150000 +0800" channel="叱咤903">
+    <title lang="zh_HK">知薰E</title>
+    <desc>朱薰</desc>
+  </programme>
+  <programme start="20261231150000 +0800" stop="20261231163000 +0800" channel="叱咤903">
+    <title lang="zh_HK">口水多過浪花</title>
+    <desc>鄭裕玲,余迪偉,傑朱,余德丞</desc>
+  </programme>
+  <programme start="20261231163000 +0800" stop="20261231170000 +0800" channel="叱咤903">
+    <title lang="zh_HK">廣東歌關注組</title>
+    <desc>阿酸</desc>
+  </programme>
+  <programme start="20261231170000 +0800" stop="20261231190000 +0800" channel="叱咤903">
+    <title lang="zh_HK">聖艾粒LaLaLaLa</title>
+    <desc>少爺占,當奴,Jacky</desc>
+  </programme>
+  <programme start="20261231190000 +0800" stop="20261231200000 +0800" channel="叱咤903">
+    <title lang="zh_HK">集雜志</title>
+    <desc>急急子</desc>
+  </programme>
+  <programme start="20261231200000 +0800" stop="20261231210000 +0800" channel="叱咤903">
+    <title lang="zh_HK">叱咤樂壇Brand Yourself</title>
+    <desc>Woody</desc>
+  </programme>
+  <programme start="20261231210000 +0800" stop="20261231220000 +0800" channel="叱咤903">
+    <title lang="zh_HK">PUMP吧！</title>
+    <desc>馬騮搣,Terry</desc>
+  </programme>
+  <programme start="20261231220000 +0800" stop="20261231230000 +0800" channel="叱咤903">
+    <title lang="zh_HK">心跳行星8520</title>
+    <desc>歪歪</desc>
+  </programme>
+  <programme start="20261231230000 +0800" stop="20270101000000 +0800" channel="叱咤903">
+    <title lang="zh_HK">支力支力EX</title>
+    <desc>薛晉寧</desc>
+  </programme>
+  <programme start="20270101000000 +0800" stop="20270101010000 +0800" channel="叱咤903">
+    <title lang="zh_HK">singaleungsong</title>
+    <desc>梁子</desc>
+  </programme>
+  <programme start="20270101010000 +0800" stop="20270101020000 +0800" channel="叱咤903">
+    <title lang="zh_HK">失眠藥</title>
+    <desc>Oscar</desc>
   </programme>
   <programme start="20261230020000 +0800" stop="20261230070000 +0800" channel="AM864">
     <title lang="zh_HK">The Early Hours</title>
@@ -334,6 +322,30 @@
     <desc>Joel Delacy</desc>
   </programme>
   <programme start="20261231000000 +0800" stop="20261231020000 +0800" channel="AM864">
+    <title lang="zh_HK">The Early Hours</title>
+    <desc>Joel Delacy</desc>
+  </programme>
+  <programme start="20261231020000 +0800" stop="20261231070000 +0800" channel="AM864">
+    <title lang="zh_HK">The Early Hours</title>
+    <desc>Joel Delacy</desc>
+  </programme>
+  <programme start="20261231070000 +0800" stop="20261231120000 +0800" channel="AM864">
+    <title lang="zh_HK">Morning Mix</title>
+    <desc>Joel Delacy</desc>
+  </programme>
+  <programme start="20261231120000 +0800" stop="20261231170000 +0800" channel="AM864">
+    <title lang="zh_HK">Afternoon Call</title>
+    <desc>Joel Delacy</desc>
+  </programme>
+  <programme start="20261231170000 +0800" stop="20261231210000 +0800" channel="AM864">
+    <title lang="zh_HK">Evenings</title>
+    <desc>Joel Delacy</desc>
+  </programme>
+  <programme start="20261231210000 +0800" stop="20270101000000 +0800" channel="AM864">
+    <title lang="zh_HK">Into the Night</title>
+    <desc>Joel Delacy</desc>
+  </programme>
+  <programme start="20270101000000 +0800" stop="20270101020000 +0800" channel="AM864">
     <title lang="zh_HK">The Early Hours</title>
     <desc>Joel Delacy</desc>
   </programme>
