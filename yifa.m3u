@@ -2975,7 +2975,7 @@ http://nn.7x9d.cn/深圳最新.php?id=szdsj
 http://nn.7x9d.cn/深圳最新.php?id=szcjsh
 #EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/深圳少儿.png" group-title="广东酒店",深圳少儿
 http://nn.7x9d.cn/深圳最新.php?id=szse
-#EXTINF:-1 group-title="广东酒店",深圳移动电视
+#EXTINF:-1 tvg-id="深圳移动电视" tvg-name="深圳移动电视" group-title="广东酒店",深圳移动电视
 http://nn.7x9d.cn/深圳最新.php?id=szyd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sparkssssssssss/epg/main/logo/深圳国际.png" group-title="广东酒店",深圳国际
 http://nn.7x9d.cn/深圳最新.php?id=szgj
@@ -4373,9 +4373,9 @@ http://bobohome.ignorelist.com:20247/migu?id=838151753
 http://bobohome.ignorelist.com:20247/migu?id=626064707
 #EXTINF:-1 group-title="咪咕央视2",江苏城市频道
 http://bobohome.ignorelist.com:20247/migu?id=626064714
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
 http://bobohome.ignorelist.com:20247/migu?id=626064674
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
 http://bobohome.ignorelist.com:20247/migu?id=628008321
 #EXTINF:-1 group-title="咪咕央视2",江苏影视频道
 http://bobohome.ignorelist.com:20247/migu?id=626064697
@@ -4403,11 +4403,11 @@ http://bobohome.ignorelist.com:20247/migu?id=955227985
 http://bobohome.ignorelist.com:20247/migu?id=955227996
 #EXTINF:-1 group-title="咪咕央视2",溧水新闻综合
 http://bobohome.ignorelist.com:20247/migu?id=639737327
-#EXTINF:-1 group-title="咪咕央视2",陕西银龄频道
+#EXTINF:-1 tvg-id="陕西银龄频道" tvg-name="陕西银龄频道" group-title="咪咕央视2",陕西银龄频道
 http://bobohome.ignorelist.com:20247/migu?id=956909362
 #EXTINF:-1 group-title="咪咕央视2",陕西都市青春频道
 http://bobohome.ignorelist.com:20247/migu?id=956909358
-#EXTINF:-1 group-title="咪咕央视2",陕西秦腔频道
+#EXTINF:-1 tvg-id="陕西秦腔频道" tvg-name="陕西秦腔频道" group-title="咪咕央视2",陕西秦腔频道
 http://bobohome.ignorelist.com:20247/migu?id=956909303
 #EXTINF:-1 group-title="咪咕央视2",陕西新闻资讯频道
 http://bobohome.ignorelist.com:20247/migu?id=956909289
@@ -4611,9 +4611,9 @@ http://xch819.cn:7788/838151753
 http://xch819.cn:7788/626064707
 #EXTINF:-1 group-title="咪咕央视2",江苏城市频道
 http://xch819.cn:7788/626064714
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
 http://xch819.cn:7788/626064674
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
 http://xch819.cn:7788/628008321
 #EXTINF:-1 group-title="咪咕央视2",江苏影视频道
 http://xch819.cn:7788/626064697
@@ -4643,11 +4643,11 @@ http://xch819.cn:7788/955227985
 http://xch819.cn:7788/955227996
 #EXTINF:-1 group-title="咪咕央视2",溧水新闻综合
 http://xch819.cn:7788/639737327
-#EXTINF:-1 group-title="咪咕央视2",陕西银龄频道
+#EXTINF:-1 tvg-id="陕西银龄频道" tvg-name="陕西银龄频道" group-title="咪咕央视2",陕西银龄频道
 http://xch819.cn:7788/956909362
 #EXTINF:-1 group-title="咪咕央视2",陕西都市青春频道
 http://xch819.cn:7788/956909358
-#EXTINF:-1 group-title="咪咕央视2",陕西秦腔频道
+#EXTINF:-1 tvg-id="陕西秦腔频道" tvg-name="陕西秦腔频道" group-title="咪咕央视2",陕西秦腔频道
 http://xch819.cn:7788/956909303
 #EXTINF:-1 group-title="咪咕央视2",陕西新闻资讯频道
 http://xch819.cn:7788/956909289
@@ -4861,9 +4861,9 @@ http://mg.cttv.vip/838151753
 http://mg.cttv.vip/626064707
 #EXTINF:-1 group-title="咪咕央视2",江苏城市频道
 http://mg.cttv.vip/626064714
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
 http://mg.cttv.vip/626064674
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
 http://mg.cttv.vip/628008321
 #EXTINF:-1 group-title="咪咕央视2",江苏影视频道
 http://mg.cttv.vip/626064697
@@ -4893,11 +4893,11 @@ http://mg.cttv.vip/955227985
 http://mg.cttv.vip/955227996
 #EXTINF:-1 group-title="咪咕央视2",溧水新闻综合
 http://mg.cttv.vip/639737327
-#EXTINF:-1 group-title="咪咕央视2",陕西银龄频道
+#EXTINF:-1 tvg-id="陕西银龄频道" tvg-name="陕西银龄频道" group-title="咪咕央视2",陕西银龄频道
 http://mg.cttv.vip/956909362
 #EXTINF:-1 group-title="咪咕央视2",陕西都市青春频道
 http://mg.cttv.vip/956909358
-#EXTINF:-1 group-title="咪咕央视2",陕西秦腔频道
+#EXTINF:-1 tvg-id="陕西秦腔频道" tvg-name="陕西秦腔频道" group-title="咪咕央视2",陕西秦腔频道
 http://mg.cttv.vip/956909303
 #EXTINF:-1 group-title="咪咕央视2",陕西新闻资讯频道
 http://mg.cttv.vip/956909289
@@ -5123,9 +5123,9 @@ http://175.24.134.198:1234/838151753
 http://175.24.134.198:1234/626064707
 #EXTINF:-1 group-title="咪咕央视2",江苏城市频道
 http://175.24.134.198:1234/626064714
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
 http://175.24.134.198:1234/626064674
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
 http://175.24.134.198:1234/628008321
 #EXTINF:-1 group-title="咪咕央视2",江苏影视频道
 http://175.24.134.198:1234/626064697
@@ -5153,11 +5153,11 @@ http://175.24.134.198:1234/955227985
 http://175.24.134.198:1234/955227996
 #EXTINF:-1 group-title="咪咕央视2",溧水新闻综合
 http://175.24.134.198:1234/639737327
-#EXTINF:-1 group-title="咪咕央视2",陕西银龄频道
+#EXTINF:-1 tvg-id="陕西银龄频道" tvg-name="陕西银龄频道" group-title="咪咕央视2",陕西银龄频道
 http://175.24.134.198:1234/956909362
 #EXTINF:-1 group-title="咪咕央视2",陕西都市青春频道
 http://175.24.134.198:1234/956909358
-#EXTINF:-1 group-title="咪咕央视2",陕西秦腔频道
+#EXTINF:-1 tvg-id="陕西秦腔频道" tvg-name="陕西秦腔频道" group-title="咪咕央视2",陕西秦腔频道
 http://175.24.134.198:1234/956909303
 #EXTINF:-1 group-title="咪咕央视2",陕西新闻资讯频道
 http://175.24.134.198:1234/956909289
@@ -5373,9 +5373,9 @@ https://my9.ltd/tv/migu/?pid=838151753
 https://my9.ltd/tv/migu/?pid=626064707
 #EXTINF:-1 group-title="咪咕央视2",江苏城市频道
 https://my9.ltd/tv/migu/?pid=626064714
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
 https://my9.ltd/tv/migu/?pid=626064674
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
 https://my9.ltd/tv/migu/?pid=628008321
 #EXTINF:-1 group-title="咪咕央视2",江苏影视频道
 https://my9.ltd/tv/migu/?pid=626064697
@@ -5405,11 +5405,11 @@ https://my9.ltd/tv/migu/?pid=955227985
 https://my9.ltd/tv/migu/?pid=955227996
 #EXTINF:-1 group-title="咪咕央视2",溧水新闻综合
 https://my9.ltd/tv/migu/?pid=639737327
-#EXTINF:-1 group-title="咪咕央视2",陕西银龄频道
+#EXTINF:-1 tvg-id="陕西银龄频道" tvg-name="陕西银龄频道" group-title="咪咕央视2",陕西银龄频道
 https://my9.ltd/tv/migu/?pid=956909362
 #EXTINF:-1 group-title="咪咕央视2",陕西都市青春频道
 https://my9.ltd/tv/migu/?pid=956909358
-#EXTINF:-1 group-title="咪咕央视2",陕西秦腔频道
+#EXTINF:-1 tvg-id="陕西秦腔频道" tvg-name="陕西秦腔频道" group-title="咪咕央视2",陕西秦腔频道
 https://my9.ltd/tv/migu/?pid=956909303
 #EXTINF:-1 group-title="咪咕央视2",陕西新闻资讯频道
 https://my9.ltd/tv/migu/?pid=956909289
@@ -5619,9 +5619,9 @@ https://iptv.raind.fun/838151753
 https://iptv.raind.fun/626064707
 #EXTINF:-1 group-title="咪咕央视2",江苏城市频道
 https://iptv.raind.fun/626064714
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
+#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Jiangsu/江苏国际.png" group-title="咪咕央视2",江苏国际
 https://iptv.raind.fun/626064674
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="https://raw.githubusercontent.com/yufeilai666/myepg/logo_info/logo/江苏教育.png" group-title="咪咕央视2",江苏教育
 https://iptv.raind.fun/628008321
 #EXTINF:-1 group-title="咪咕央视2",江苏影视频道
 https://iptv.raind.fun/626064697
@@ -5651,11 +5651,11 @@ https://iptv.raind.fun/955227985
 https://iptv.raind.fun/955227996
 #EXTINF:-1 group-title="咪咕央视2",溧水新闻综合
 https://iptv.raind.fun/639737327
-#EXTINF:-1 group-title="咪咕央视2",陕西银龄频道
+#EXTINF:-1 tvg-id="陕西银龄频道" tvg-name="陕西银龄频道" group-title="咪咕央视2",陕西银龄频道
 https://iptv.raind.fun/956909362
 #EXTINF:-1 group-title="咪咕央视2",陕西都市青春频道
 https://iptv.raind.fun/956909358
-#EXTINF:-1 group-title="咪咕央视2",陕西秦腔频道
+#EXTINF:-1 tvg-id="陕西秦腔频道" tvg-name="陕西秦腔频道" group-title="咪咕央视2",陕西秦腔频道
 https://iptv.raind.fun/956909303
 #EXTINF:-1 group-title="咪咕央视2",陕西新闻资讯频道
 https://iptv.raind.fun/956909289
@@ -6035,7 +6035,7 @@ http://38.75.136.137:98/gslb/dsdqpub/gxyd.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/gxys.m3u8?auth=testpub
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Guangxi/广西综艺旅游.png" group-title="央视频",广西综艺旅游
 http://38.75.136.137:98/gslb/dsdqpub/gxzy.m3u8?auth=testpub
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频",湖北经视
+#EXTINF:-1 tvg-id="湖北经视" tvg-name="湖北经视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频",湖北经视
 http://38.75.136.137:98/gslb/dsdqpub/hbjs.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="湖北教育" tvg-name="湖北教育" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北教育.png" group-title="央视频",湖北教育
 http://38.75.136.137:98/gslb/dsdqpub/hbjy.m3u8?auth=testpub
@@ -6565,7 +6565,7 @@ http://107.150.60.122/live/gxxw.m3u8
 http://107.150.60.122/live/gxgj.m3u8
 #EXTINF:-1 tvg-id="湖北综合" tvg-name="湖北综合" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北综合.png" group-title="央视频3",湖北综合
 http://107.150.60.122/live/hbzh.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频3",湖北经视
+#EXTINF:-1 tvg-id="湖北经视" tvg-name="湖北经视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频3",湖北经视
 http://107.150.60.122/live/hbjs.m3u8
 #EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北影视.png" group-title="央视频3",湖北影视
 http://107.150.60.122/live/hbys.m3u8
@@ -6801,7 +6801,7 @@ http://192.151.150.154/live/gxxw.m3u8
 http://192.151.150.154/live/gxgj.m3u8
 #EXTINF:-1 tvg-id="湖北综合" tvg-name="湖北综合" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北综合.png" group-title="央视频3",湖北综合
 http://192.151.150.154/live/hbzh.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频3",湖北经视
+#EXTINF:-1 tvg-id="湖北经视" tvg-name="湖北经视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频3",湖北经视
 http://192.151.150.154/live/hbjs.m3u8
 #EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北影视.png" group-title="央视频3",湖北影视
 http://192.151.150.154/live/hbys.m3u8
@@ -7037,7 +7037,7 @@ http://198.204.228.26/live/gxxw.m3u8
 http://198.204.228.26/live/gxgj.m3u8
 #EXTINF:-1 tvg-id="湖北综合" tvg-name="湖北综合" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北综合.png" group-title="央视频3",湖北综合
 http://198.204.228.26/live/hbzh.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频3",湖北经视
+#EXTINF:-1 tvg-id="湖北经视" tvg-name="湖北经视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北经视.png" group-title="央视频3",湖北经视
 http://198.204.228.26/live/hbjs.m3u8
 #EXTINF:-1 tvg-id="湖北影视" tvg-name="湖北影视" tvg-logo="https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/TVlogos/China/Hubei/湖北影视.png" group-title="央视频3",湖北影视
 http://198.204.228.26/live/hbys.m3u8
